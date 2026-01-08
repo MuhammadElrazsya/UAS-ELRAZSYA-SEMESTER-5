@@ -2,10 +2,9 @@
 
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\MahasiswaController;
+use App\Http\Controllers\AlatMedisController; 
 
-Route::resource('mahasiswa', MahasiswaController::class)->name('mahasiswa', 'mahasiswa');
-
+Route::resource('alat-medis', AlatMedisController::class);
 
 Route::get('/', function () {
     return view('home');
